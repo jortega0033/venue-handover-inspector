@@ -6,7 +6,7 @@ Working instructions for this repository. Read this file first, then the documen
 
 An offline browser workbench for a community venue team: record room conditions before an event, inspect again afterward against a chosen template revision, compare the two finalized snapshots by stable item ID and print the handover. Python 3.12 standard library and SQLite, `127.0.0.1` only, fictional venue and synthetic evidence images.
 
-**Nothing is implemented yet.** The repository holds the plan, the delivery tooling and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
+**Only the scaffold exists; there is no product behaviour yet.** The repository holds the plan, the delivery tooling, the backlog in epic #1 and a runnable scaffold (layout, smoke tests, CI). Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
 
 ## Sources of truth
 
@@ -40,8 +40,8 @@ Python 3.12 or 3.13. No install step is needed.
 
 | Purpose | Command | Status |
 |---|---|---|
-| Tests | `python -m unittest discover -s tests` | planned: real with the scaffold |
-| Help and version | `python -m venue_handover --help` | planned: real with the scaffold |
+| Tests | `python -m unittest discover -s tests` | real (scaffold) |
+| Help and version | `python -m venue_handover --help` | real (scaffold) |
 | Create a data directory with the fixtures | `python -m venue_handover init --data-dir ./data` | planned: #2 |
 | Run the app | `python -m venue_handover serve --port 8771 --data-dir ./data` | planned: #2 |
 | Check the data | `python -m venue_handover check --data-dir ./data` | planned: #7 |
